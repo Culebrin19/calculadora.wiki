@@ -53,6 +53,7 @@ function opcio(parametreOperacio) {
 }
 
 
+# En la funcio calcular, li dic que passi a float el contingut de les variables (son string). Despres amb un switch miro si el contingut que hi ha dins de la variable operacio es: +, -, * o /. En base a lo que sigo, farà una operacio o una altra.
 function calcular() { // Mirar que ficar en les condicions, perque no igualo cap valor
   let numero1 = parseFloat(operador1);
   let numero2 = parseFloat(operador2);
