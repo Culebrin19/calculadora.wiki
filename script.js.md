@@ -7,12 +7,13 @@ var operacio = "";
 var valorInicial = 0;
 
 
-### Aquí li dic que al carregar la pàgina, me mostri dins del input resultat el numero 0 (no funciona).
-// var operand1 = "0";
-// document.addEventListener("DOMContentLoaded", function () {
-//   operand1 = "0";
-//   document.getElementById("resultat").value = operand1;
-// });
+### Aquí li dic que al carregar la pàgina, me mostri dins del input resultat el numero 0.
+var operand1 = "0";
+
+document.addEventListener("DOMContentLoaded", function () {
+  operand1 = "0";
+  document.getElementById("resultat").value = operand1;
+});
 
 
 function mostrar() {
