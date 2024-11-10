@@ -53,8 +53,7 @@ function opcio(parametreOperacio) {
 }
 
 
-# En la funcio calcular, li dic que passi a float el contingut de les variables (son string). Despres amb un switch miro si el contingut que hi ha dins de la variable operacio es: +, -, * o /. En base a lo que sigo, farà una operacio o una altra.
-function calcular() { // Mirar que ficar en les condicions, perque no igualo cap valor
+# En la funcio calcular, li dic que passi a float el contingut de les variables (son string). 
   let numero1 = parseFloat(operador1);
   let numero2 = parseFloat(operador2);
 
@@ -70,6 +69,8 @@ function calcular() { // Mirar que ficar en les condicions, perque no igualo cap
   //   resultat = numero1 / numero2;
   // }
 
+#  Despres amb un switch miro si el contingut que hi ha dins de la variable operacio es: +, -, * o /.En base a lo que sigo, farà una operacio o una altra.
+function calcular() { // Mirar que ficar en les condicions, perque no igualo cap valor
   switch (operacio) {
     case "+":
       resultat = numero1 + numero2;
@@ -85,11 +86,14 @@ function calcular() { // Mirar que ficar en les condicions, perque no igualo cap
       break;
   }
 
+# Imprimeixo per pantalla el resultat.
   document.getElementById("resultat").value = resultat;
 
   // canviarTorn();
 }
 
+
+# En la funcio mostrarResultat, crido a la funcio calcular per a que calculi el valor dels numeros i ho imprimeixi per pantalla. Acte seguit, li dic que ha de canviar el valor de torn i la variable operacio (que guardia la operacio actual) no ha de tenir res.
 function mostrarResultat() {
   calcular();
   torn = true;  // per a que comenci amb el primer operador
@@ -97,29 +101,7 @@ function mostrarResultat() {
 }
 
 
-// function canviarTorn() {
-//   // MIRAR COM INDICAR-LI A QUIN TIPUS D'OPERACIO ES FA CLICK
-//   if (operacio == "+") {
-//     torn = !torn;
-//     document.getElementById("errors").value = "Prova d'error sumar";
-//     // resultat = operador1 + operador2;
-//   } else if (operacio == "-") {
-//     torn = !torn;
-//     document.getElementById("errors").value = "Prova d'error restar";
-//     resultat = operador1 - operador2;
-//   } else if (operacio == "*") {
-//     torn = !torn;
-//     document.getElementById("errors").value = "Prova d'error mutiplicar";
-//     resultat = operador1 * operador2;
-//   } else if (operacio == "/") {
-//     torn = !torn;
-//     document.getElementById("errors").value = "Prova d'error dividir";
-//     resultat = operador1 / operador2;
-//   }
-//   // torn = !torn; // mirara si canvia el valor de torn al contrari
-//   document.getElementById("resultat").value = resultat;
-// }
-
+# Aqui estan totes les funcions assignades al seu boto corresponent, la te potencia eleva a dos el numero que se li passa (depenent del torn que sigui) hi ho mostra per pantalla.
 function potencia(){
   let mostrar = document.getElementById("resultat");
   let numero = parseFloat(mostrar.value);
