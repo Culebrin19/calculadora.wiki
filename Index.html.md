@@ -16,3 +16,6 @@
       <button type="button" onclick="mostrar()">Enviar</button>    // Mostra el formulari que es llegirà un cop es faci click al boto, 
                                                                    i se li passa el nom d'usuari i el tipus de calculadora (normal, cientifica)
 
+
+
+
