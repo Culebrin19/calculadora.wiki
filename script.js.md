@@ -116,18 +116,20 @@ function realQuadrada(){
   mostrar.value = Math.sqrt(numero);
 }
 
+
+# Aquesta funciona fa lo mateix que les demes, primer mira que la longitud no sigui més gran o igual a 6, en el cas de ser-ho, enviara un missatge d'error a la functio error (com a parametre). 
 function tractarUn() {
   if (torn) {
     if (operador1.length >= 6) {
       errors("Massa digits");
       return;
     }
-    if(operador1=="++" || operador1=="--" || operador1=="**" || operador1=="//"){
-      errors("Systax error");
-    }
+
+# Després concatena els valors amb els que ja tenia i imprimeix el vaolor  al input amb id resultat
     operador1 = operador1 + "1";
     resultat = document.getElementById("resultat").value = operador1;
     document.getElementById("resultat").value = operador1 + " " + operacio;
+# Aquí en el cas de que no cumpleixi la primera condicio (o sigui, torn es false), farà lo mateix que abans pero en la variable operador2.
   } else {
     if (operador2.length >= 6) {
       errors("Massa digits");
@@ -139,186 +141,8 @@ function tractarUn() {
   }
 }
 
-function tractarDos() {
-  if (torn) {
-    if (operador1.length >= 6) {
-      errors("Massa digits");
-      return;
-    }
-    operador1 = operador1 + "2";
-    pantalla = document.getElementById("resultat").value = operador1;
-    document.getElementById("resultat").value = operador1 + " " + operacio;
-  } else {
-    if (operador2.length >= 6) {
-      errors("Massa digits");
-      return;
-    }
-    operador2 = operador2 + "2";
-    resultat = document.getElementById("resultat").value = operador2;
-    document.getElementById("resultat").value = operador1 + " " + operacio + " " + operador2;
-  }
-}
 
-function tractarTres() {
-  if (torn) {
-    if (operador1.length >= 6) {
-      errors("Massa digits");
-      return;
-    }
-    operador1 = operador1 + "3";
-    resultat = document.getElementById("resultat").value = operador1;
-    document.getElementById("resultat").value = operador1 + " " + operacio;
-  } else {
-    if (operador2.length >= 6) {
-      errors("Massa digits");
-      return;
-    }
-    operador2 = operador2 + "3";
-    resultat = document.getElementById("resultat").value = operador2;
-    document.getElementById("resultat").value = operador1 + " " + operacio + " " + operador2;
-  }
-}
-
-function tractarQuatre() {
-  if (torn) {
-    if (operador1.length >= 6) {
-      errors("Massa digits");
-      return;
-    }
-    operador1 = operador1 + "4";
-    resultat = document.getElementById("resultat").value = operador1;
-    document.getElementById("resultat").value = operador1 + " " + operacio;
-  } else {
-    if (operador2.length >= 6) {
-      errors("Massa digits");
-      return;
-    }
-    operador2 = operador2 + "4";
-    resultat = document.getElementById("resultat").value = operador2;
-    document.getElementById("resultat").value = operador1 + " " + operacio + " " + operador2;
-  }
-}
-
-function tractarCinc() {
-  if (torn) {
-    if (operador1.length >= 6) {
-      errors("Massa digits");
-      return;
-    }
-    operador1 = operador1 + "5";
-    pantalla = document.getElementById("resultat").value = operador1;
-    document.getElementById("resultat").value = operador1 + " " + operacio;
-  } else {
-    if (operador2.length >= 6) {
-      errors("Massa digits");
-      return;
-    }
-    operador2 = operador2 + "5";
-    pantalla = document.getElementById("resultat").value = operador2;
-    document.getElementById("resultat").value = operador1 + " " + operacio + " " + operador2;
-  }
-}
-
-function tractarSis() {
-  if (torn) {
-    if (operador1.length >= 6) {
-      errors("Massa digits");
-      return;
-    }
-    operador1 = operador1 + "6";
-    pantalla = document.getElementById("resultat").value = operador1;
-    document.getElementById("resultat").value = operador1 + " " + operacio;
-  } else {
-    if (operador2.length >= 6) {
-      errors("Massa digits");
-      return;
-    }
-    operador2 = operador2 + "6";
-    pantalla = document.getElementById("resultat").value = operador2;
-    document.getElementById("resultat").value = operador1 + " " + operacio + " " + operador2;
-  }
-}
-
-function tractarSet() {
-  if (torn) {
-    if (operador1.length >= 6) {
-      errors("Massa digits");
-      return;
-    }
-    operador1 = operador1 + "7";
-    pantalla = document.getElementById("resultat").value = operador1;
-    document.getElementById("resultat").value = operador1 + " " + operacio;
-  } else {
-    if (operador2.length >= 6) {
-      errors("Massa digits");
-      return;
-    }
-    operador2 = operador2 + "7";
-    pantalla = document.getElementById("resultat").value = operador2;
-    document.getElementById("resultat").value = operador1 + " " + operacio + " " + operador2;
-  }
-}
-
-function tractarVuit() {
-  if (torn) {
-    if (operador1.length >= 6) {
-      errors("Massa digits");
-      return;
-    }
-    operador1 = operador1 + "8";
-    pantalla = document.getElementById("resultat").value = operador1;
-    document.getElementById("resultat").value = operador1 + " " + operacio;
-  } else {
-    if (operador2.length >= 6) {
-      errors("Massa digits");
-      return;
-    }
-    operador2 = operador2 + "8";
-    pantalla = document.getElementById("resultat").value = operador2;
-    document.getElementById("resultat").value = operador1 + " " + operacio + " " + operador2;
-  }
-}
-
-function tractarNou() {
-  if (torn) {
-    if (operador1.length >= 6) {
-      errors("Massa digits");
-      return;
-    }
-    operador1 = operador1 + "9";
-    document.getElementById("resultat").value = operador1 + " " + operacio;
-  } else {
-    if (operador2.length >= 6) {
-      errors("Massa digits");
-      return;
-    }
-    operador2 = operador2 + "9";
-    pantalla = document.getElementById("resultat").value = operador2;
-    document.getElementById("resultat").value = operador1 + " " + operacio + " " + operador2;
-  }
-}
-
-function tractarZero() {
-  if (torn) {
-    if (operador1.length >= 6) {
-      errors("Massa digits");
-      return;
-    }
-    operador1 = operador1 + "0";
-    pantalla = document.getElementById("resultat").value = operador1;
-    document.getElementById("resultat").value = operador1 + " " + operacio;
-  } else {
-    if (operador2.length >= 6) {
-      errors("Massa digits");
-      return;
-    }
-    operador2 = operador2 + "0";
-    pantalla = document.getElementById("resultat").value = operador2;
-    document.getElementById("resultat").value = operador1 + " " + operacio + " " + operador2;
-  }
-}
-
-
+# Aquí esborro els contingut que tenen les variables operador1, operador2, la variable que guarda la operacio i li dic que torn es true (operador1).
 function esborrar() {
   operador1 = "";
   operador2 = "";
@@ -328,6 +152,7 @@ function esborrar() {
   document.getElementById("resultat").value = "0";
 }
 
+# Fa casi lo mateix que la funcio anterior, solament que esborrar l'ultim digit de la cadena mirant el torn (true o false).
 function esborrarUltim() {
   if (torn) {
     operador1=operador1.slice(0, -1);
@@ -338,6 +163,7 @@ function esborrarUltim() {
   }
 }
 
+# I aqui les funcions per a mourte pel historial
 function goBack() {
   window.history.back();
 }
