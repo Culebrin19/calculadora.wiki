@@ -1,7 +1,3 @@
-
-   ### Carregar la funcio de mostrarZero quan carrega la pantalla (no funciona).
-  <div class="calculadora" onload="mostrarZero()">       
-
 ### Un input per a mostrar le contingut de la calculadora per pantalla. Està disabled per a que no es pugui passar res per teclat (lletres o simbols).
     <input type="text" name="resultat" id="resultat" disabled><br><br>
 
