@@ -40,16 +40,12 @@ function mostrar() {
 }
 
 
-function mostrarZero() {
-  document.getElementById("resultat").value = valorInicial; // MIRAR ON FICAR-HO DINS D'UNA FUNCIO
-
-}
-
-
+# En aquesta funcio li arriben els missatges d'error com a paramtre i estableixo per pantalla l'error amb innerText.
 function errors(missatge) {
   document.getElementById("errors").innerText = missatge + ",fes enter a la URL per a poder continuar";
 }
 
+# Aquí comprobo quin boto de tots es fa click (cada crida de funcio en l'arxiu html te com a paramtre el seu valor, per exemple, la suma te opcio("+"). I depen de que li arriba, ho guardo en la variable global de operacio i després li dic que ha de canviar el valor de torn al seu valor contrari (per defecte el true, aixi que al fer click a alguna operacio, canviaria a false).
 function opcio(parametreOperacio) {
   operacio = parametreOperacio;
   torn = !torn;
