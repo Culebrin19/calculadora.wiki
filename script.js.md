@@ -21,15 +21,15 @@ document.addEventListener("DOMContentLoaded", function () {
 
 
 # Aquí lo que faig es mirar quin nom i tipus de calculadora s'ha ficat en el formulari de index.html. Dins de la contant tipus guardo el tipus de calculadora i dins de la constant nom, el nom de l'usuari.
-# Després guardo dins de localStorage el nom d'usuari i en un altre el tipus. 
-# Un cop guardat, miro si el tipu que arriba es normal o contifica, en el cas de normal redirigeix a la pagina calculadora.html, en el cas de cientifica, redirigeix a calculadoraCientifica.html. Si no es cumpleix cap, mostra una alerta per pentalla.
+
 function mostrar() {
   const tipus = document.getElementById("tipusCalculadora").value;
   const nom = document.getElementById("nom").value;
-
+# Després guardo dins de localStorage el nom d'usuari i en un altre el tipus. 
   localStorage.setItem("nomUsuari", nom);
   localStorage.setItem("tipusCalculadora", tipus);
 
+# Un cop guardat, miro si el tipu que arriba es normal o contifica, en el cas de normal redirigeix a la pagina calculadora.html, en el cas de cientifica, redirigeix a calculadoraCientifica.html. Si no es cumpleix cap, mostra una alerta per pentalla.
   if (tipus == "normal") {
     window.location.href = "/html/calculadora.html";
   } else if (tipus == "cientifica") {
