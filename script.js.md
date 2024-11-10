@@ -1,4 +1,4 @@
-### Totes les variables que s'utilitzaran en el script
+#  Totes les variables que s'utilitzaran en el script
 var torn = true; // boolean, si es fa click a una operacio, canvia de true (operador 1) a false (operador 2)
 var operador1 = 0;
 var operador2 = 0;
@@ -7,7 +7,9 @@ var operacio = "";
 var valorInicial = 0;
 
 
-### Aquí li dic que al carregar la pàgina, me mostri dins del input resultat el numero 0.
+
+
+#  Aquí li dic que al carregar la pàgina, me mostri dins del input resultat el numero 0.
 var operand1 = "0";
 
 document.addEventListener("DOMContentLoaded", function () {
@@ -16,6 +18,10 @@ document.addEventListener("DOMContentLoaded", function () {
 });
 
 
+
+
+# Aquí lo que faig es mirar quin nom i tipus de calculadora s'ha ficat en el formulari de index.html. Dins de la contant tipus guardo el tipus de calculadora i dins de la constant nom, el nom de l'usuari.
+Després guardo dins de localStorage el nom d'usuari i en un altre el tipus.
 function mostrar() {
   const tipus = document.getElementById("tipusCalculadora").value;
   const nom = document.getElementById("nom").value;
