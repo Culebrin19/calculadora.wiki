@@ -1,11 +1,14 @@
 
-  <h2 id="titol">Calculadora Normal</h2>
-  <div class="calculadora" onload="mostrarZero()">        ### Carregar la funcio de mostrarZero quan carrega la pantalla (no funciona)
+   ### Carregar la funcio de mostrarZero quan carrega la pantalla (no funciona).
+  <div class="calculadora" onload="mostrarZero()">       
 
+### Un input per a mostrar le contingut de la calculadora per pantalla. Està disabled per a que no es pugui passar res per teclat (lletres o simbols).
     <input type="text" name="resultat" id="resultat" disabled><br><br>
+
+### Un div per a que es mostrin els erros de la calculadora.
     <div id="errors"></div>
 
-
+### Aquí tots el botons que té la calculadora, cada boto te la seva propia funcio on permet imprimir el numero per pantalla o fer els calculs.
     <br>
     <button id="seven" value="7" onclick="tractarSet()">7</button>
     <button id="eight" value="8" onclick="tractarVuit()">8</button>
